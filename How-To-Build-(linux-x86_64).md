@@ -6,3 +6,7 @@
 * OpenJDK 8 or later
 * maven 3
 * cmake
+
+## Build
+
+Clone this repository, and checkout one of feature/ffmpeg-nogpl* branch.
