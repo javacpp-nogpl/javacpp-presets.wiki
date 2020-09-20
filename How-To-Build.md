@@ -1,3 +1,5 @@
+Build for linux-x86_64 target.
+
 # Pre-requisite
 
 ## Tools
