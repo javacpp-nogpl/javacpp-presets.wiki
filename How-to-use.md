@@ -28,7 +28,8 @@ After build and install the artifact, you can add dependencies to your pom.xml a
 
 ## Use forked version
 
-If you want to use our `forked` version published on maven central:
+If you want to use our `forked` version published on maven central.
+Replace the groupId with 'com.github.javacpp-nogpl'.
 
 ```
     <properties>
