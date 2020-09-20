@@ -25,12 +25,12 @@ $ sudo yum install boost-devel ccache clang gcc-c++ gcc-gfortran java-1.8.0-open
 
 # Build
 
-Clone this repository, and checkout one of ffmpeg-nogpl* branch.
+Clone this repository, and checkout one of ffmpeg-nogpl-extension* branch.
 
 Use maven to build:
 
 ```
-$ mvn -pl ffmpeg-nogpl install
+$ mvn -pl ffmpeg-nogpl -P ffmpeg-nogpl install
 ```
 
 ## Tips
