@@ -15,12 +15,7 @@ For CentOS 7:
 
 ### Development libraries
 
-    $ sudo yum install boost-devel ccache clang gcc-c++ gcc-gfortran java-1.8.0-openjdk-devel \
-        ant python python36-devel python36-pip swig file which wget unzip tar bzip2 gzip xz patch \
-        make autoconf-archive libtool bison flex perl nasm yasm alsa-lib-devel freeglut-devel \
-        gtk2-devel libusb-devel libusb1-devel curl-devel expat-devel gettext-devel openssl-devel zlib-devel \
-        SDL-devel libva-devel libxkbcommon-devel libxkbcommon-x11-devel xcb-util* fontconfig-devel libffi-devel ragel
-
+    $ sudo yum install boost-devel ccache clang gcc-c++ gcc-gfortran java-1.8.0-openjdk-devel ant python python36-devel python36-pip swig file which wget unzip tar bzip2 gzip xz patch make autoconf-archive libtool bison flex perl nasm yasm alsa-lib-devel freeglut-devel gtk2-devel libusb-devel libusb1-devel curl-devel expat-devel gettext-devel openssl-devel zlib-devel SDL-devel libva-devel libxkbcommon-devel libxkbcommon-x11-devel xcb-util* fontconfig-devel libffi-devel ragel
 
 ## Build
 
