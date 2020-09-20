@@ -1,0 +1,8 @@
+# How to build for Linux x86_64
+
+## Pre-requisite
+
+* Linux (CentOS 7 recommended)
+* OpenJDK 8 or later
+* maven 3
+* cmake
