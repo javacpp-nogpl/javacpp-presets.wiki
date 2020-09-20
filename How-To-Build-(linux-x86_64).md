@@ -9,4 +9,4 @@
 
 ## Build
 
-Clone this repository, and checkout one of feature/ffmpeg-nogpl* branch.
+Clone this repository, and checkout one of ffmpeg-nogpl* branch.
