@@ -1,5 +1,7 @@
 # Maven
 
+Add dependencies to your pom.xml.
+
 ```
     <properties>
         <javacpp.version>4.3.1-1.5.5-SNAPSHOT</javacpp.version>
@@ -19,3 +21,5 @@
         </dependency>
     </dependencies>
 ```
+
+Keypoint is to use `linux-x86_64-nogpl` classifier.
