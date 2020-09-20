@@ -10,3 +10,7 @@
 ## Build
 
 Clone this repository, and checkout one of ffmpeg-nogpl* branch.
+
+Use maven to build:
+
+    $ mvn --projects ffmpeg-nogpl install
