@@ -1,3 +1,5 @@
+How to use the non-GPL artifact.
+
 ## pom.xml
 
 Add dependencies to your pom.xml.
