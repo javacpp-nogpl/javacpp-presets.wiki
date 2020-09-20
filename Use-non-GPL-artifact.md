@@ -1,4 +1,4 @@
-# Maven
+## pom.xml
 
 Add dependencies to your pom.xml.
 
@@ -23,3 +23,38 @@ Add dependencies to your pom.xml.
 ```
 
 Keypoint is to use `linux-x86_64-nogpl` classifier.
+
+## Use forked versionc
+
+If you want to use forked version deployed on maven central:
+
+```
+    <properties>
+        <javacpp.version>4.3.1-1.5.4-SNAPSHOT</javacpp.version>
+    </properties>
+
+    <repositories>
+        <repository>
+            <id>snapshots-repo</id>
+            <url>https://oss.sonatype.org/content/repositories/snapshots</url>
+            <releases><enabled>false</enabled></releases>
+            <snapshots><enabled>true</enabled></snapshots>
+        </repository>
+    </repositories>
+
+    <dependencies>
+        <dependency>
+            <groupId>com.github.javacpp-nogpl</groupId>
+            <artifactId>ffmpeg</artifactId>
+            <version>${javacpp.version}</version>
+        </dependency>
+        <dependency>
+            <groupId>com.github.javacpp-nogpl</groupId>
+            <artifactId>ffmpeg</artifactId>
+            <version>${javacpp.version}</version>
+            <classifier>linux-x86_64-nogpl</classifier>
+        </dependency>
+    </dependencies>
+```
+
+
