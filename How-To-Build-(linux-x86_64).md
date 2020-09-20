@@ -32,3 +32,8 @@ Use maven to build:
 ```
 $ mvn -pl ffmpeg-nogpl install
 ```
+
+## Tips
+
+* To skip native rebuild, add `-Djavacpp.cppbuild.skip=true` argument to mvn.
+
