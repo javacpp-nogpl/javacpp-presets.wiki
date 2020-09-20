@@ -2,7 +2,7 @@ How to use the non-GPL artifact.
 
 ## pom.xml
 
-Add dependencies to your pom.xml.
+After build and install the artifact, you can add dependencies to your pom.xml and use it.
 
 ```
     <properties>
@@ -28,7 +28,7 @@ Keypoint is to use `linux-x86_64-nogpl` classifier.
 
 ## Use forked version
 
-If you want to use our `forked` version deployed on maven central:
+If you want to use our `forked` version published on maven central:
 
 ```
     <properties>
