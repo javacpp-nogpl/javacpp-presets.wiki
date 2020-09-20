@@ -1,2 +1,2 @@
-* [[How to Build (linux x86_64)]]
+* [[How to Build]]
 * [[Use non GPL artifact]]
