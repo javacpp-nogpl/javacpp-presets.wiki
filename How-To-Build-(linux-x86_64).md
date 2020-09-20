@@ -37,3 +37,10 @@ $ mvn -pl ffmpeg-nogpl -P ffmpeg-nogpl install
 
 * To skip native rebuild, add `-Djavacpp.cppbuild.skip=true` argument to mvn.
 
+# Use the generated artifact
+
+You need to add two dependencies.
+
+* org.bytedeco:ffmpeg:${version}
+* org.bytedeco:ffmpeg:${version}:linux-x86_64-nogpl
+
