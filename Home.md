@@ -1,2 +1,2 @@
 * [[How to Build]]
-* [[Use non GPL artifact]]
+* [[How to Use]]
