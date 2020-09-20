@@ -1,5 +1,3 @@
-# How to build for Linux x86_64
-
 ## Pre-requisite
 
 ### Tools
