@@ -10,8 +10,12 @@
 For CentOS 7:
 
 ```
-$ sudo yum install java-1.8.0-openjdk-devel maven cmake3
+$ sudo yum install java-1.8.0-openjdk-devel cmake3
 ```
+
+See [Installing Apache Maven](https://maven.apache.org/install.html) to install Maven 3.
+Note: maven provided by CentOS 7 is too old so you can't use it.
+
 
 ## Development libraries
 
