@@ -24,9 +24,9 @@ Add dependencies to your pom.xml.
 
 Keypoint is to use `linux-x86_64-nogpl` classifier.
 
-## Use forked versionc
+## Use forked version
 
-If you want to use forked version deployed on maven central:
+If you want to use our `forked` version deployed on maven central:
 
 ```
     <properties>
