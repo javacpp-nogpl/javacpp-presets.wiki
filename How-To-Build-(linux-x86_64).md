@@ -5,7 +5,7 @@
 ### Tools
 
 * Linux (CentOS 7 recommended)
-* OpenJDK 8 or later
+* OpenJDK 8 
 * maven 3
 * cmake 3
 
