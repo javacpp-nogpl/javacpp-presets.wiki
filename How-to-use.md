@@ -25,6 +25,9 @@ After build and install the artifact, you can add dependencies to your pom.xml a
     </dependencies>
 ```
 
+Default artifact is non-GPL version.
+
+If you want to use GPL version, set classifier to "linux-x86_64-gpl".
 
 ## Use forked version
 
