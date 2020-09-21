@@ -33,7 +33,7 @@ $ sudo rpm -e libva libva-devel
 
 # Build
 
-Clone this repository, and checkout one of ffmpeg-nogpl-extension* branch.
+Clone this repository.
 
 Use maven to build:
 
