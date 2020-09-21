@@ -2,7 +2,7 @@ How to use the non-GPL artifact.
 
 ## pom.xml
 
-After build and install the artifact, you can add dependencies to your pom.xml and use it.
+After build and install the artifact, you can add following dependencies to your pom.xml to use it.
 
 ```
     <properties>
