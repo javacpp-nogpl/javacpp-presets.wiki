@@ -20,7 +20,7 @@ After build and install the artifact, you can add dependencies to your pom.xml a
             <groupId>org.bytedeco</groupId>
             <artifactId>ffmpeg</artifactId>
             <version>${javacpp.version}</version>
-            <classifier>linux-x86_64-nogpl</classifier> <!-- Use '-nogpl' suffix -->
+            <classifier>linux-x86_64</classifier>
         </dependency>
     </dependencies>
 ```
