@@ -29,7 +29,7 @@ Default artifact is non-GPL version.
 
 If you want to use GPL version, set classifier to "linux-x86_64-gpl".
 
-## Use forked version
+## Use forked version from maven central
 
 If you want to use our `forked` version published on maven central.
 Replace the groupId with 'com.github.javacpp-nogpl'.
