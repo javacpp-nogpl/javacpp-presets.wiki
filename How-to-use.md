@@ -6,8 +6,7 @@ After build and install the artifact, you can add following dependencies to your
 
 ```
     <properties>
-        <javacpp.version>4.3.1-1.5.4</javacpp.version>
-        <!-- <javacpp.version>4.3.1-1.5.5-SNAPSHOT</javacpp.version> -->
+        <javacpp.version>4.3.1-1.5.5-SNAPSHOT</javacpp.version>
     </properties>
 
     <!-- This is needed to use SNAPSHOT artifact -->
@@ -38,6 +37,7 @@ replace the groupId with 'com.github.javacpp-nogpl'.
 ```
     <properties>
         <javacpp.version>4.3.1-1.5.4</javacpp.version>
+        <!-- <javacpp.version>4.3.1-1.5.5-SNAPSHOT</javacpp.version> -->
     </properties>
 
     <!-- If you want to use SNAPSHOT version, you need this repository settings. -->
