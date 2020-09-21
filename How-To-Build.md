@@ -54,3 +54,5 @@ You need to add two dependencies.
 * org.bytedeco:ffmpeg:${version}
 * org.bytedeco:ffmpeg:${version}:linux-x86_64
 
+If you want to use GPL version, use "linux-x86_64-gpl" classifier instead.
+
