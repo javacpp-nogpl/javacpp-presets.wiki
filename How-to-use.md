@@ -36,9 +36,10 @@ Replace the groupId with 'com.github.javacpp-nogpl'.
 
 ```
     <properties>
-        <javacpp.version>4.3.1-1.5.5-SNAPSHOT</javacpp.version>
+        <javacpp.version>4.3.1-1.5.4</javacpp.version>
     </properties>
 
+    <!-- If you want to use SNAPSHOT version, you need this -->
     <repositories>
         <repository>
             <id>snapshots-repo</id>
