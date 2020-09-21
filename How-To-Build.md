@@ -38,8 +38,10 @@ Clone this repository, and checkout one of ffmpeg-nogpl-extension* branch.
 Use maven to build:
 
 ```
-$ mvn -pl ffmpeg-nogpl -P ffmpeg-nogpl install
+$ mvn -pl ffmpeg install
 ```
+
+If you want to build GPL version, add "-P ffmpeg-gpl" option.
 
 ## Tips
 
@@ -50,5 +52,5 @@ $ mvn -pl ffmpeg-nogpl -P ffmpeg-nogpl install
 You need to add two dependencies.
 
 * org.bytedeco:ffmpeg:${version}
-* org.bytedeco:ffmpeg:${version}:linux-x86_64-nogpl
+* org.bytedeco:ffmpeg:${version}:linux-x86_64
 
