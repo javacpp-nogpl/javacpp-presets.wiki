@@ -33,7 +33,7 @@ Replace the groupId with 'com.github.javacpp-nogpl'.
 
 ```
     <properties>
-        <javacpp.version>4.3.1-1.5.4-SNAPSHOT</javacpp.version>
+        <javacpp.version>4.3.1-1.5.5-SNAPSHOT</javacpp.version>
     </properties>
 
     <repositories>
@@ -55,7 +55,7 @@ Replace the groupId with 'com.github.javacpp-nogpl'.
             <groupId>com.github.javacpp-nogpl</groupId>
             <artifactId>ffmpeg</artifactId>
             <version>${javacpp.version}</version>
-            <classifier>linux-x86_64-nogpl</classifier>
+            <classifier>linux-x86_64</classifier>
         </dependency>
     </dependencies>
 ```
