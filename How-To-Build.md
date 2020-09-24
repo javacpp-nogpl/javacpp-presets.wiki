@@ -1,5 +1,13 @@
 Build for linux-x86_64 target.
 
+# Note
+
+The no-GPL pull request is already merged at upstream https://github.com/bytedeco/javacpp-presets/.
+
+Pull request is https://github.com/bytedeco/javacpp-presets/pull/950.
+
+So you don't need to use this repository anymore.
+
 # Pre-requisite
 
 ## Tools
